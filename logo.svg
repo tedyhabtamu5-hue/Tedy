@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="Tedy">
+  <defs>
+    <radialGradient id="bgGlow" cx="50%" cy="28%" r="72%">
+      <stop offset="0%" stop-color="#1d5b33"/>
+      <stop offset="52%" stop-color="#0a2013"/>
+      <stop offset="100%" stop-color="#020805"/>
+    </radialGradient>
+    <linearGradient id="rimGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#b8ff85"/>
+      <stop offset="45%" stop-color="#95ff50" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#ff5a1f" stop-opacity="0.8"/>
+    </linearGradient>
+    <linearGradient id="tTop" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#eaffd9"/>
+      <stop offset="42%" stop-color="#95ff50"/>
+      <stop offset="100%" stop-color="#37a819"/>
+    </linearGradient>
+    <linearGradient id="tSide" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#2c8415"/>
+      <stop offset="100%" stop-color="#0f3309"/>
+    </linearGradient>
+    <linearGradient id="playHot" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ffbe3b"/>
+      <stop offset="50%" stop-color="#ff5a1f"/>
+      <stop offset="100%" stop-color="#ff2d78"/>
+    </linearGradient>
+    <linearGradient id="gloss" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="neonGlow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="3.5" result="b"/>
+      <feMerge>
+        <feMergeNode in="b"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <!-- App badge -->
+  <rect x="4" y="4" width="120" height="120" rx="30" fill="url(#bgGlow)" stroke="url(#rimGrad)" stroke-width="3"/>
+  <!-- Top glass sheen -->
+  <path d="M34 8 H94 C108 8 120 20 120 34 V44 C94 56 34 56 8 44 V34 C8 20 20 8 34 8 Z" fill="url(#gloss)"/>
+
+  <!-- Cinema signal rings -->
+  <circle cx="64" cy="64" r="46" fill="none" stroke="#95ff50" stroke-opacity="0.14" stroke-width="1.5" stroke-dasharray="10 10"/>
+  <path d="M96 42 A34 34 0 0 1 96 86" fill="none" stroke="#95ff50" stroke-width="2.6" stroke-linecap="round" stroke-opacity="0.55"/>
+  <path d="M32 42 A34 34 0 0 0 32 86" fill="none" stroke="#ff5a1f" stroke-width="2.2" stroke-linecap="round" stroke-opacity="0.45"/>
+
+  <!-- 3D extruded shadow of T -->
+  <path d="M29 36 C29 30.5 33.5 26 39 26 H91 C96.5 26 101 30.5 101 36 V43 C101 48.5 96.5 53 91 53 H77 V99 C77 104.5 72.5 109 67 109 H61 C55.5 109 51 104.5 51 99 V53 H39 C33.5 53 29 48.5 29 43 Z" fill="url(#tSide)" transform="translate(2, 4)"/>
+
+  <!-- Sharp glowing stylized T -->
+  <g filter="url(#neonGlow)">
+    <path d="M27 32 C27 26.5 31.5 22 37 22 H93 L86 43 H74 V95 C74 100.5 69.5 105 64 105 H60 C54.5 105 50 100.5 50 95 V43 H37 C31.5 43 27 38.5 27 33 Z" fill="url(#tTop)"/>
+  </g>
+
+  <!-- Crisp beveled highlight stripe along top bar -->
+  <path d="M35 27 H85" stroke="#ffffff" stroke-opacity="0.65" stroke-width="2.4" stroke-linecap="round"/>
+
+  <!-- Embedded cinema play triangle -->
+  <path d="M55 56 L77 69 L55 82 Z" fill="#05130b"/>
+  <path d="M57.5 60 L72.5 69 L57.5 78 Z" fill="url(#playHot)"/>
+
+  <!-- Tiny sparkle dot -->
+  <circle cx="94" cy="24" r="3" fill="#ffbe3b"/>
+</svg>

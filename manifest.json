@@ -1,0 +1,17 @@
+{
+  "name": "Tedy",
+  "short_name": "Tedy",
+  "description": "Stream movies, series and anime fast on phone, desktop & Smart TV. Free, no account.",
+  "start_url": "./index.html#/home",
+  "scope": "./",
+  "display": "standalone",
+  "display_override": ["standalone", "fullscreen"],
+  "orientation": "any",
+  "background_color": "#04120b",
+  "theme_color": "#04120b",
+  "categories": ["entertainment", "video"],
+  "icons": [
+    { "src": "./logo.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" },
+    { "src": "./logo.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "maskable" }
+  ]
+}
